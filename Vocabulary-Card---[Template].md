@@ -28,4 +28,5 @@ I should remember that inserting a new line using markdown requires pressing Ent
 ##Sources/Citations
 
 Markdown intro: https://www.mylifeorganized.net/support/notes-formatting-with-Markdown/
+
 Template definition: https://www.labelplanet.co.uk/glossary/template/#:~:text=A%20document%20used%20in%20electronic,text%20or%20images%20as%20required.
