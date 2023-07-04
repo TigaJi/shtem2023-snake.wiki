@@ -8,9 +8,9 @@
 * Given the cipher text, you cant figure out the plain text without the key
 * If you take something and encrypt it, you have to decrypt it using the same key used to enrypt
 * One common application of hash functions is to store passwords in a password database
-* A salt value is a large random string can be used to store in a password database along with a hash of the passwod with the salt appended to it
+* A salt value is a large random string can be used to store in a password database along with a hash of the password with the salt appended to it
 * Asymmetric Key Cryptography also includes a key generation function which is randomized like in Symmetric Key Cryptography, but instead of producing a single key, it produces a pair of keys, one of which is referred to as a public key and the other is referred to as a private key
 * These different keys have different functions:
-        * encrypt (p, public key) -> c
-        * decrypt (c, private key) -> p
+  * encrypt (p, public key) -> 
+  * decrypt (c, private key) -> p
 * Hybrid Encryption uses a combination of symmetric key and asymmetric key cryptography
