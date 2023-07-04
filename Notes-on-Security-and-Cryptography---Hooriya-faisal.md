@@ -11,6 +11,6 @@
 * A salt value is a large random string can be used to store in a password database along with a hash of the password with the salt appended to it
 * Asymmetric Key Cryptography also includes a key generation function which is randomized like in Symmetric Key Cryptography, but instead of producing a single key, it produces a pair of keys, one of which is referred to as a public key and the other is referred to as a private key
 * These different keys have different functions:
-  * encrypt (p, public key) -> 
+  * encrypt (p, public key) -> c
   * decrypt (c, private key) -> p
 * Hybrid Encryption uses a combination of symmetric key and asymmetric key cryptography
