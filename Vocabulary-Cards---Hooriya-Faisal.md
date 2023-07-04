@@ -4,8 +4,11 @@ Official Definition:
 An algorithm can explore more search place to increase the possibility that the algorithm can find good enough solutions.
 
 Paraphrased Definition: Learning about the world by making decisions
+
 Example: learning to ride a bike by trying (and failing)
-You only get to learn about what you try to do due to censored data
+
+You only get to learn about what you try to do due to censored data 
+
 Example: You go to Stanford so you don't know what it would be like to go to MIT
 
 Source/Citation: 
